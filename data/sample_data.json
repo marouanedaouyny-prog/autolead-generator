@@ -1,0 +1,57 @@
+[
+  {
+    "name": "La Terrazza",
+    "address": "25 Rue de Rivoli, 75001 Paris, France",
+    "phone": "+33142360000",
+    "rating": "4.7",
+    "reviews": "234",
+    "postal_code": "75001",
+    "city": "Paris",
+    "source": "google_maps",
+    "scraped_date": "2024-01-15"
+  },
+  {
+    "name": "Pizzeria Da Michele",
+    "address": "32 Rue du Faubourg Saint-Antoine, 75012 Paris, France",
+    "phone": "+33143420000",
+    "rating": "4.5",
+    "reviews": "189",
+    "postal_code": "75012",
+    "city": "Paris",
+    "source": "google_maps",
+    "scraped_date": "2024-01-15"
+  },
+  {
+    "name": "Trattoria Enzo",
+    "address": "18 Rue des Francs-Bourgeois, 75004 Paris, France",
+    "phone": "+33142780000",
+    "rating": "4.8",
+    "reviews": "312",
+    "postal_code": "75004",
+    "city": "Paris",
+    "source": "google_maps",
+    "scraped_date": "2024-01-15"
+  },
+  {
+    "name": "Casa Nostra",
+    "address": "45 Boulevard Saint-Germain, 75005 Paris, France",
+    "phone": "+33143540000",
+    "rating": "4.6",
+    "reviews": "156",
+    "postal_code": "75005",
+    "city": "Paris",
+    "source": "google_maps",
+    "scraped_date": "2024-01-15"
+  },
+  {
+    "name": "Il Pastaio",
+    "address": "22 Rue de la République, 75002 Paris, France",
+    "phone": "+33142610000",
+    "rating": "4.9",
+    "reviews": "278",
+    "postal_code": "75002",
+    "city": "Paris",
+    "source": "google_maps",
+    "scraped_date": "2024-01-15"
+  }
+]
